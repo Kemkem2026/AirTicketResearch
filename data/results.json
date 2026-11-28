@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T07:24:24.615Z",
+  "generatedAt": "2026-11-28T19:50:57.698Z",
   "currency": "jpy",
   "origins": [
     "TYO"
@@ -92,48 +92,14 @@
       "mode": "alliance",
       "alliance": "oneworld",
       "groupBy": "subregion",
-      "airlines": [
-        {
-          "airline": "QR",
-          "airlineName": null,
-          "groupResults": [
-            {
-              "group": "South America",
-              "destination": "BHZ",
-              "cityName": "Belo Horizonte",
-              "countryName": "Brazil",
-              "origin": "TYO",
-              "price": 397872,
-              "departureAt": "2026-11-28T21:55:00+09:00",
-              "returnAt": "2026-11-30T13:00:00-03:00"
-            }
-          ]
-        }
-      ]
+      "airlines": []
     },
     {
       "label": "SkyTeam加盟の海外航空会社(往復)",
       "mode": "alliance",
       "alliance": "skyteam",
       "groupBy": "subregion",
-      "airlines": [
-        {
-          "airline": "KE",
-          "airlineName": null,
-          "groupResults": [
-            {
-              "group": "Eastern Asia",
-              "destination": "BJS",
-              "cityName": "Beijing",
-              "countryName": "China",
-              "origin": "TYO",
-              "price": 80067,
-              "departureAt": "2026-11-28T20:40:00+09:00",
-              "returnAt": "2026-11-30T14:15:00+08:00"
-            }
-          ]
-        }
-      ]
+      "airlines": []
     },
     {
       "label": "Star Alliance加盟の海外航空会社(往復)",
@@ -147,7 +113,24 @@
       "mode": "airlines",
       "alliance": null,
       "groupBy": "subregion",
-      "airlines": []
+      "airlines": [
+        {
+          "airline": "TR",
+          "airlineName": "スクート",
+          "groupResults": [
+            {
+              "group": "South-Eastern Asia",
+              "destination": "JKT",
+              "cityName": "Jakarta",
+              "countryName": "Indonesia",
+              "origin": "TYO",
+              "price": 91626,
+              "departureAt": "2026-11-30T02:15:00+09:00",
+              "returnAt": "2026-11-30T20:10:00+07:00"
+            }
+          ]
+        }
+      ]
     }
   ],
   "homeCarrierScopes": [
