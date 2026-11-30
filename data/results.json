@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:18:40.896Z",
+  "generatedAt": "2026-11-30T07:43:35.551Z",
   "currency": "jpy",
   "origins": [
     "TYO"
@@ -71,19 +71,7 @@
         "staralliance",
         "other"
       ],
-      "results": [
-        {
-          "destination": "TAS",
-          "cityName": "Tashkent",
-          "countryName": "Uzbekistan",
-          "origin": "TYO",
-          "price": 251520,
-          "airline": "IJ",
-          "alliance": "other",
-          "departureAt": "2026-11-30T06:00:00+09:00",
-          "returnAt": "2026-11-30T23:30:00+05:00"
-        }
-      ]
+      "results": []
     }
   ],
   "carrierScopes": [
@@ -113,24 +101,7 @@
       "mode": "airlines",
       "alliance": null,
       "groupBy": "subregion",
-      "airlines": [
-        {
-          "airline": "TR",
-          "airlineName": "スクート",
-          "groupResults": [
-            {
-              "group": "South-Eastern Asia",
-              "destination": "JKT",
-              "cityName": "Jakarta",
-              "countryName": "Indonesia",
-              "origin": "TYO",
-              "price": 100350,
-              "departureAt": "2026-11-30T08:50:00+09:00",
-              "returnAt": "2026-11-30T23:30:00+07:00"
-            }
-          ]
-        }
-      ]
+      "airlines": []
     }
   ],
   "homeCarrierScopes": [
